@@ -1,0 +1,120 @@
+:root {
+    --cor-principal: rgb(122, 122, 122);
+    --cor-principal-hover: rgb(90, 90, 90);
+    --cor-borda: gray;
+    --cor-borda-clara: #ccc;
+    --cor-texto-claro: white;
+
+    --radius-grande: 24px;
+    --radius-medio: 12px;
+
+    --padding-grande: 60px;
+    --padding-medio: 40px;
+    --padding-pequeno: 12px;
+
+    --gap-grande: 24px;
+    --gap-medio: 32px;
+    --gap-pequeno: 12px;
+
+    --largura-card: 480px;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: var(--cor-principal);
+}
+
+body {
+    display: grid;
+    height: 100vh;
+    place-items: center;
+}
+
+h1 {
+    color: black;
+}
+
+.CampoPreencher {
+    display: flex;
+    width: var(--largura-card);
+    height: 480px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--gap-grande);
+    border-radius: var(--radius-grande);
+    border: 2px solid var(--cor-borda);
+    padding: var(--padding-grande);
+}
+
+input {
+    width: 100%;
+    text-align: center;
+    padding: 24px;
+    border-radius: var(--radius-grande);
+    border: 2px solid var(--cor-borda);
+}
+
+.clicaveis {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-pequeno);
+}
+
+.clicaveis button {
+    padding: 10px;
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border-radius: var(--radius-grande);
+    border: none;
+}
+
+.clicaveis a {
+    color: var(--cor-borda);
+    text-decoration: none;
+}
+
+.Exibe {
+    display: flex;
+    width: var(--largura-card);
+    min-height: 300px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--gap-medio);
+    border-radius: var(--radius-grande);
+    border: 2px solid var(--cor-borda);
+    padding: var(--padding-medio);
+}
+
+.Exibe span {
+    width: 100%;
+    text-align: center;
+    padding: var(--padding-pequeno);
+    border-radius: var(--radius-medio);
+    border: 2px solid var(--cor-borda);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--gap-pequeno);
+    width: 80%;
+}
+
+.buttons button {
+    padding: var(--padding-pequeno);
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    border-radius: var(--radius-grande);
+    width: 500px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background-color: var(--cor-principal-hover);
+}
